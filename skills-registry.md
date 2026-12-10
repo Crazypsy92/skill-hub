@@ -12,13 +12,14 @@
 | daily-review | `daily-review` | 全天工作/学习/生活复盘，Obsidian 日志模板，严格区分已做/已问/待验证 | 4 | `git clone -b daily-review https://github.com/Crazypsy92/skill-hub.git` |
 | article-refinement | `article-refinement` | 文章/论文/开题报告审校与表达优化，保留作者原意与术语，不以规避 AIGC 检测为目标 | 4 | `git clone -b article-refinement https://github.com/Crazypsy92/skill-hub.git` |
 
-## 原始仓库（保留，作为上游存档）
+## 来源与版权
 
-| Skill | 原仓库 | 状态 |
+| Skill | 来源 | 说明 |
 |---|---|---|
-| engineering-worklog + daily-review | [engineering-worklog-skill](https://github.com/Crazypsy92/engineering-worklog-skill) | 已迁移到 skill-hub，原仓库保留 |
-| unified-content-notes | [unified-content-notes](https://github.com/Crazypsy92/unified-content-notes) | 已迁移到 skill-hub，原仓库保留 |
-| academic-research-suite | 上游 Imbad0202/academic-research-skills v3.24.5 (CC BY-NC 4.0) | 融合改编版 |
+| engineering-worklog + daily-review | 原 `engineering-worklog-skill` 仓库（已删除） | 完整迁入 `engineering-worklog`、`daily-review` 两个分支 |
+| unified-content-notes | 原 `unified-content-notes` 仓库（已删除） | 完整迁入 `unified-content-notes` 分支 |
+| article-refinement | 原本地 WorkBuddy 子 skill | 迁入 `article-refinement` 分支，非 GitHub 来源 |
+| academic-research-suite | 上游 Imbad0202/academic-research-skills v3.24.5 (CC BY-NC 4.0) | 融合改编版，保留原作者署名 |
 
 ## 分支管理约定
 
